@@ -1,5 +1,9 @@
 # Video Motion Reference Breakdown Skill for Gemini
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A video motion reference breakdown skill for Gemini that breaks down a reference video's motion, cuts, and sound into an original direction brief.
 
 This video motion reference breakdown is for creators and builders who use Gemini and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable video motion reference breakdown workflow instead of improvising each time.
